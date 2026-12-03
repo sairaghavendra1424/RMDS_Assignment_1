@@ -1,0 +1,20 @@
+{
+    "implementation": 3,
+    "model": "DeepLabV3Plus",
+    "encoder": "ResNet50",
+    "encoder_weights": "ImageNet",
+    "input_size": [
+        512,
+        512
+    ],
+    "num_classes": 5,
+    "batch_size": 4,
+    "epochs": 25,
+    "optimizer": "AdamW",
+    "learning_rate": 0.0001,
+    "weight_decay": 0.0001,
+    "loss": "Weighted Cross Entropy",
+    "scheduler": "ReduceLROnPlateau",
+    "mixed_precision": true,
+    "seed": 42
+}
